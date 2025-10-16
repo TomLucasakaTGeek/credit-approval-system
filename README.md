@@ -1,6 +1,12 @@
 # Credit Approval System Backend API
 
-This project implements a Credit Approval System API using Django 4+, Django Rest Framework (DRF), PostgreSQL as the database, and Celery for background data ingestion. The entire application stack is containerized using Docker Compose, allowing it to be started with a single command.
+This project implements a Credit Approval System API using:-
+- Django 4+,
+- Django Rest Framework (DRF),
+- PostgreSQL as the database,
+- Celery for background data ingestion.
+  
+The entire application stack is containerized using Docker Compose, allowing it to be started with a single command.
 ---
 # 🚀 Setup and Execution
 ## Prerequisites
@@ -10,7 +16,7 @@ You must have Docker Desktop (or Docker Engine and Docker Compose Plugin) instal
 1. Clone the Repository:
 ```bash
 copy code
-git clone 
+git clone https://github.com/TomLucasakaTGeek/credit-approval-system.git
 cd credit-approval-system
 ```
 2. Create and activate Python Virtual Environment
